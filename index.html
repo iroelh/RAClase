@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1b4c">
+  <meta name="description" content="Alebrije 2040: juguete prospectivo mexicano, modular, reparable y explorable en 3D y realidad aumentada.">
+  <meta property="og:title" content="Alebrije 2040 — Juguete prospectivo mexicano">
+  <meta property="og:description" content="Explora un juguete mexicano del 2040 en 3D y colócalo en tu espacio con realidad aumentada.">
+  <meta property="og:image" content="assets/alebrije2040.png">
+  <meta property="og:type" content="website">
+  <title>Alebrije 2040 — Juguete prospectivo mexicano</title>
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <!--
+    <model-viewer> usa renderizado WebGL en el navegador y ofrece
+    acceso a AR mediante WebXR / Scene Viewer / AR Quick Look.
+  -->
+  <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.3.1/model-viewer.min.js">
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Alebrije 2040, inicio">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>ALEBRIJE 2040</span>
+    </a>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#historia">Historia</a>
+      <a href="#circular">Circularidad</a>
+      <a href="#explorar">3D + RA</a>
+    </nav>
+
+    <div class="render-status" id="renderStatus" title="Capacidad gráfica detectada">
+      Comprobando WebGL…
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DISEÑO PROSPECTIVO · MÉXICO · 2040</p>
+        <h1>Un juguete que no se desecha.<br><em>Se transforma.</em></h1>
+        <p class="hero-lead">
+          Alebrije 2040 imagina un juguete mexicano para una generación que
+          juega, repara, intercambia piezas y vuelve a inventar lo que ya tiene.
+          Su identidad mezcla color, gráfica popular y una anatomía fantástica
+          inspirada en el espíritu de los alebrijes.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#explorar">Explorar en 3D</a>
+          <button class="button button-secondary" id="heroArButton" type="button">
+            Ver en mi espacio
+          </button>
+        </div>
+
+        <p class="compatibility">
+          iPhone / iPad: AR Quick Look · Android: WebXR / Scene Viewer
+        </p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <img src="assets/alebrije2040.png"
+             alt=""
+             width="1254"
+             height="1254"
+             fetchpriority="high">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+      </div>
+    </section>
+
+    <section class="story-section" id="historia">
+      <div class="section-heading">
+        <p class="eyebrow">UNA HISTORIA POSIBLE</p>
+        <h2>El juguete que creció con su dueña</h2>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-card story-card-featured">
+          <span class="story-year">2040</span>
+          <h3>La primera mañana</h3>
+          <p>
+            En una colonia de la Ciudad de México, una niña abre una caja pequeña:
+            adentro no hay un juguete terminado, sino un compañero por construir.
+            El cuerpo, las patas, las orejas, la cresta y la cola llegan como piezas
+            grandes y reconocibles. Nada está pegado de forma permanente.
+          </p>
+          <p>
+            Ella decide qué criatura será ese día. Lo arma, lo desarma y descubre
+            que cada unión tiene una lógica visible. El juguete no oculta cómo está
+            hecho: le enseña a comprenderlo.
+          </p>
+        </article>
+
+        <article class="story-card">
+          <span class="story-step">01</span>
+          <h3>Armar</h3>
+          <p>
+            Las piezas modulares se combinan para crear distintas siluetas.
+            El juego empieza antes de que la criatura exista.
+          </p>
+        </article>
+
+        <article class="story-card">
+          <span class="story-step">02</span>
+          <h3>Imaginar</h3>
+          <p>
+            Los colores, flores, perforaciones y formas fantásticas funcionan
+            como pistas para inventar nombres, poderes, territorios e historias.
+          </p>
+        </article>
+
+        <article class="story-card">
+          <span class="story-step">03</span>
+          <h3>Reparar</h3>
+          <p>
+            Si una pieza se pierde o se rompe, no se sustituye el juguete completo:
+            se reemplaza únicamente el componente necesario.
+          </p>
+        </article>
+
+        <article class="story-card">
+          <span class="story-step">04</span>
+          <h3>Herederar</h3>
+          <p>
+            Años después, el juguete puede pasar a otra niña o niño, con nuevas
+            piezas y nuevas historias. El objeto cambia, pero continúa.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="identity-section">
+      <div class="identity-copy">
+        <p class="eyebrow">IDENTIDAD SIN DISFRAZ</p>
+        <h2>Mexicano por su manera de imaginar</h2>
+        <p>
+          La propuesta no reproduce una artesanía específica. Toma como punto de
+          partida una idea profundamente mexicana: convertir lo cotidiano en
+          criaturas exuberantes, coloridas y narrativas. La gráfica floral,
+          los contrastes intensos y la anatomía fantástica hacen que cada versión
+          parezca pertenecer a una familia distinta, aunque comparta las mismas
+          reglas de construcción.
+        </p>
+      </div>
+
+      <div class="palette" aria-label="Paleta cromática del juguete">
+        <span style="--swatch:#18c7b5"><b>Turquesa</b></span>
+        <span style="--swatch:#ff5d4d"><b>Coral</b></span>
+        <span style="--swatch:#192e78"><b>Índigo</b></span>
+        <span style="--swatch:#f2a51a"><b>Cempasúchil</b></span>
+        <span style="--swatch:#74af32"><b>Nopal</b></span>
+      </div>
+    </section>
+
+    <section class="circular-section" id="circular">
+      <div class="section-heading">
+        <p class="eyebrow">PRODUCCIÓN CIRCULAR</p>
+        <h2>Diseñado para tener más de una vida</h2>
+        <p class="section-intro">
+          La circularidad aquí no es decoración: organiza la arquitectura del
+          producto. Esta es una visión prospectiva de cómo podría funcionar en 2040.
+        </p>
+      </div>
+
+      <div class="loop" aria-label="Ciclo de vida circular propuesto">
+        <article>
+          <span>1</span>
+          <h3>Fabricar localmente</h3>
+          <p>Piezas producidas cerca del lugar de uso, con lotes pequeños y trazables.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Jugar y reconfigurar</h3>
+          <p>Un mismo sistema produce muchas criaturas, reduciendo la necesidad de reemplazo.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Mantener y reparar</h3>
+          <p>Uniones accesibles y componentes sustituibles prolongan la vida útil.</p>
+        </article>
+        <article>
+          <span>4</span>
+          <h3>Recuperar material</h3>
+          <p>Al final de cada pieza, se separa por familia material para volver al ciclo productivo.</p>
+        </article>
+      </div>
+
+      <aside class="design-note">
+        <strong>Nota de diseño:</strong>
+        para un desarrollo real, los materiales, diámetros de piezas, uniones,
+        pinturas, bordes y tolerancias tendrían que verificarse con la normativa
+        de seguridad infantil aplicable al mercado de destino.
+      </aside>
+    </section>
+
+    <section class="viewer-section" id="explorar">
+      <div class="viewer-copy">
+        <p class="eyebrow">MODELO INTERACTIVO</p>
+        <h2>Gíralo. Acércate. Ponlo en tu mundo.</h2>
+        <p>
+          En pantalla puedes inspeccionar el modelo con WebGL. En un dispositivo
+          compatible, el botón de realidad aumentada lo abre a escala en tu espacio.
+        </p>
+
+        <div class="viewer-help">
+          <span><b>Arrastra</b> para rotar</span>
+          <span><b>Pellizca / rueda</b> para acercar</span>
+          <span><b>RA</b> para colocarlo en el entorno</span>
+        </div>
+
+        <div class="scale-control">
+          <label for="scaleRange">Escala de visualización</label>
+          <input id="scaleRange" type="range" min="70" max="140" value="100" step="5">
+          <output id="scaleOutput" for="scaleRange">100%</output>
+        </div>
+      </div>
+
+      <div class="viewer-shell">
+        <model-viewer
+          id="toyViewer"
+          src="models/alebrije2040.glb"
+          ios-src="models/alebrije2040.usdz"
+          poster="assets/alebrije2040.png"
+          alt="Modelo tridimensional del juguete prospectivo mexicano Alebrije 2040"
+          camera-controls
+          touch-action="pan-y"
+          auto-rotate
+          auto-rotate-delay="1200"
+          rotation-per-second="18deg"
+          shadow-intensity="1"
+          shadow-softness="0.9"
+          exposure="1.05"
+          environment-image="neutral"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          ar-placement="floor"
+          ar-scale="auto"
+          xr-environment
+          loading="eager"
+          reveal="auto">
+
+          <button slot="ar-button" class="ar-button" type="button">
+            <span aria-hidden="true">◎</span>
+            Ver en realidad aumentada
+          </button>
+
+          <div class="ar-prompt" id="arPrompt" aria-hidden="true">
+            Mueve lentamente el teléfono para detectar una superficie.
+          </div>
+
+          <div class="load-message" id="loadMessage">
+            Cargando modelo 3D…
+          </div>
+        </model-viewer>
+
+        <div class="viewer-toolbar" aria-label="Controles del visor">
+          <button type="button" id="resetView">Recentrar</button>
+          <button type="button" id="toggleRotation">Pausar giro</button>
+          <button type="button" id="openAr">Abrir RA</button>
+        </div>
+
+        <div class="model-warning" id="modelWarning" hidden>
+          El visor está mostrando la imagen de referencia porque todavía no
+          encuentra <code>models/alebrije2040.glb</code>. Agrega tu archivo GLB
+          al repositorio con ese nombre para activar el 3D.
+        </div>
+      </div>
+    </section>
+
+    <section class="future-section">
+      <div>
+        <p class="eyebrow">2040 NO ES UNA FECHA MÁGICA</p>
+        <h2>Es una decisión de diseño</h2>
+      </div>
+      <p>
+        Este juguete propone un futuro en el que la innovación no consiste en
+        añadir una pantalla a todo, sino en fabricar objetos comprensibles,
+        reparables y culturalmente significativos. Un futuro donde jugar también
+        enseña que las cosas pueden cuidarse, transformarse y volver a comenzar.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Alebrije 2040</strong>
+      <p>Concepto de juguete prospectivo mexicano · visualización WebGL + RA.</p>
+    </div>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <noscript>
+    <div class="noscript">
+      Este sitio necesita JavaScript para mostrar el modelo 3D y la realidad aumentada.
+    </div>
+  </noscript>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

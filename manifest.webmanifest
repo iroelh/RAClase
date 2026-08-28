@@ -1,0 +1,17 @@
+{
+  "name": "Alebrije 2040",
+  "short_name": "Alebrije 2040",
+  "description": "Juguete prospectivo mexicano en 3D y realidad aumentada.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f0df",
+  "theme_color": "#0d1b4c",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
